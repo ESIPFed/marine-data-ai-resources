@@ -19,6 +19,7 @@ This repository is at an early, community-development stage. Its templates, term
 ## Start here
 
 - Browse the [facility catalog](data-facilities/README.md).
+- Read the [structured catalog records](data-facilities/catalog.json).
 - Use the [facility page template](templates/data-facility-profile-template.md) to draft a profile.
 - Use or review the project's [agent skills](skills/README.md).
 - Read the [contribution guidance](CONTRIBUTING.md) before proposing a change.

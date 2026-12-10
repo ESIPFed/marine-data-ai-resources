@@ -82,7 +82,9 @@ Verify current URLs and changeable service details before relying on them. Keep 
 
 ## Write and review the profile
 
-Create or update `data-facilities/<short-name>.md` from the project template and update the catalog entry. Preserve the template's distinctions between Core, recommended, and optional material, but remove unused modules and drafting instructions from a profile proposed for publication.
+Create or update `data-facilities/<short-name>.md` from the project template. Add or update its record in `data-facilities/catalog.json`, preserving any existing stable `id`, and set `profile_path` and `profile_status` accurately. Run `python3 scripts/catalog.py` to regenerate the README tables; commit the JSON and generated README together. Follow the field definitions in CONTRIBUTING.md rather than editing generated table rows directly.
+
+Preserve the template's distinctions between Core, recommended, and optional material, but remove unused modules and drafting instructions from a profile proposed for publication.
 
 A working draft may contain clearly marked open questions. Before describing it as complete, confirm that:
 

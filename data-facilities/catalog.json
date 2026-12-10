@@ -1,0 +1,553 @@
+{
+  "schema_version": 1,
+  "resources": [
+    {
+      "id": "cchdo",
+      "kind": "facility",
+      "name": "CCHDO — CLIVAR and Carbon Hydrographic Data Office",
+      "links": [
+        {
+          "label": "CCHDO",
+          "url": "https://cchdo.ucsd.edu/"
+        }
+      ],
+      "description": "Public ship-based CTD and bottle hydrographic data, including repeat hydrography. Listed by GO-SHIP for CTD and bottle data.",
+      "profile_status": "draft",
+      "status_note": "reviewer and review cadence TBD",
+      "profile_path": "data-facilities/cchdo.md"
+    },
+    {
+      "id": "samos",
+      "kind": "facility",
+      "name": "SAMOS — Shipboard Automated Meteorological and Oceanographic System",
+      "links": [
+        {
+          "label": "SAMOS",
+          "url": "https://samos.coaps.fsu.edu/html/"
+        }
+      ],
+      "description": "Marine meteorological and near-surface oceanographic observations from research vessels and select voluntary observing ships.",
+      "profile_status": "needed",
+      "status_note": "",
+      "profile_path": null
+    },
+    {
+      "id": "ocads",
+      "kind": "facility",
+      "name": "NCEI — Ocean Carbon and Acidification Data System (OCADS)",
+      "links": [
+        {
+          "label": "OCADS",
+          "url": "https://www.ncei.noaa.gov/products/ocean-carbon-acidification-data-system"
+        }
+      ],
+      "description": "Ocean carbon and acidification data. Listed by GO-SHIP for carbon data.",
+      "profile_status": "needed",
+      "status_note": "",
+      "profile_path": null
+    },
+    {
+      "id": "jasadcp",
+      "kind": "facility",
+      "name": "Joint Archive for Shipboard ADCP (JASADCP), University of Hawaiʻi",
+      "links": [
+        {
+          "label": "CLIVAR collection",
+          "url": "http://ilikai.soest.hawaii.edu/sadcp/clivar.html"
+        },
+        {
+          "label": "data inventory",
+          "url": "http://ilikai.soest.hawaii.edu/sadcp/main_inv.html"
+        }
+      ],
+      "description": "Shipboard acoustic Doppler current profiler observations. Listed by GO-SHIP for shipboard ADCP (S-ADCP) data.",
+      "profile_status": "needed",
+      "status_note": "access links to verify during drafting",
+      "profile_path": null
+    },
+    {
+      "id": "uh-ladcp",
+      "kind": "facility",
+      "name": "University of Hawaiʻi Currents Group — lowered ADCP data",
+      "links": [
+        {
+          "label": "LADCP data",
+          "url": "http://currents.soest.hawaii.edu/clivar/ladcp"
+        }
+      ],
+      "description": "Lowered acoustic Doppler current profiler observations. Listed by GO-SHIP for lowered ADCP (L-ADCP) data.",
+      "profile_status": "needed",
+      "status_note": "access links to verify during drafting",
+      "profile_path": null
+    },
+    {
+      "id": "rvsmdc",
+      "kind": "facility",
+      "name": "Research Vessel Surface Meteorology Data Center (RVSMDC), COAPS/FSU",
+      "links": [
+        {
+          "label": "CLIVAR collection",
+          "url": "http://www.coaps.fsu.edu/RVSMDC/CLIVAR/"
+        },
+        {
+          "label": "data access",
+          "url": "http://www.coaps.fsu.edu/RVSMDC/html/data.shtml"
+        }
+      ],
+      "description": "Research-vessel surface meteorological data. Listed by GO-SHIP for surface meteorology; coordinate profile scope with SAMOS at COAPS/FSU.",
+      "profile_status": "needed",
+      "status_note": "access links to verify during drafting",
+      "profile_path": null
+    },
+    {
+      "id": "gosud",
+      "kind": "facility",
+      "name": "GOSUD — Global Ocean Surface Underway Data Project",
+      "links": [
+        {
+          "label": "GOSUD",
+          "url": "http://www.gosud.org/"
+        },
+        {
+          "label": "IODE resource description",
+          "url": "https://catalogue.odis.org/view/352"
+        }
+      ],
+      "description": "Surface underway ocean observations. Listed by GO-SHIP for underway data.",
+      "profile_status": "needed",
+      "status_note": "access links to verify during drafting",
+      "profile_path": null
+    },
+    {
+      "id": "r2r",
+      "kind": "facility",
+      "name": "R2R — Rolling Deck to Repository",
+      "links": [
+        {
+          "label": "R2R",
+          "url": "https://www.rvdata.us/"
+        }
+      ],
+      "description": "Manages research-vessel underway data, provides cruise documentation and quality assessments, and submits data to long-term archives.",
+      "profile_status": "pilot-completed",
+      "status_note": "as reported to the Cluster; profile to add",
+      "profile_path": null
+    },
+    {
+      "id": "ncei-trackline",
+      "kind": "facility",
+      "name": "NCEI — Marine Trackline Geophysical Data",
+      "links": [
+        {
+          "label": "Collection and access tools",
+          "url": "https://www.ncei.noaa.gov/products/marine-trackline-geophysical-data"
+        }
+      ],
+      "description": "NCEI collection of cruise-based bathymetry, gravity, magnetics, and other marine geophysical observations.",
+      "profile_status": "needed",
+      "status_note": "scope is this collection within NCEI",
+      "profile_path": null
+    },
+    {
+      "id": "obis-usa",
+      "kind": "facility",
+      "name": "OBIS-USA — Ocean Biodiversity Information System USA",
+      "links": [
+        {
+          "label": "USGS overview",
+          "url": "https://www.usgs.gov/ocean-biodiversity-information-system-usa"
+        },
+        {
+          "label": "data publishing service",
+          "url": "https://ipt-obis.gbif.us/"
+        }
+      ],
+      "description": "Integrates and publishes marine biological observations from U.S. waters or U.S.-funded research for the international OBIS network.",
+      "profile_status": "needed",
+      "status_note": "",
+      "profile_path": null
+    },
+    {
+      "id": "bco-dmo",
+      "kind": "facility",
+      "name": "BCO-DMO — Biological and Chemical Oceanography Data Management Office",
+      "links": [
+        {
+          "label": "BCO-DMO",
+          "url": "https://www.bco-dmo.org/"
+        }
+      ],
+      "description": "Curates and publishes oceanographic research data and supports contributors throughout the data life cycle.",
+      "profile_status": "needed",
+      "status_note": "",
+      "profile_path": null
+    },
+    {
+      "id": "edi",
+      "kind": "facility",
+      "name": "EDI — Environmental Data Initiative",
+      "links": [
+        {
+          "label": "EDI",
+          "url": "https://www.edirepository.org/"
+        }
+      ],
+      "description": "Archives and publishes ecological and environmental research data, including marine datasets and contributions from LTER sites.",
+      "profile_status": "needed",
+      "status_note": "",
+      "profile_path": null
+    },
+    {
+      "id": "seabass",
+      "kind": "facility",
+      "name": "SeaBASS — SeaWiFS Bio-optical Archive and Storage System",
+      "links": [
+        {
+          "label": "SeaBASS",
+          "url": "https://seabass.gsfc.nasa.gov/"
+        }
+      ],
+      "description": "NASA archive of in situ oceanographic and atmospheric observations, including bio-optical measurements used in satellite validation.",
+      "profile_status": "needed",
+      "status_note": "",
+      "profile_path": null
+    },
+    {
+      "id": "mvco",
+      "kind": "facility",
+      "name": "MVCO — Martha's Vineyard Coastal Observatory",
+      "links": [
+        {
+          "label": "MVCO",
+          "url": "https://mvco.whoi.edu/"
+        },
+        {
+          "label": "historical data",
+          "url": "https://mvco.whoi.edu/data/data-history/"
+        }
+      ],
+      "description": "WHOI coastal observatory providing oceanographic and meteorological observations near Martha's Vineyard, Massachusetts.",
+      "profile_status": "needed",
+      "status_note": "",
+      "profile_path": null
+    },
+    {
+      "id": "bodc",
+      "kind": "facility",
+      "name": "BODC — British Oceanographic Data Centre",
+      "links": [
+        {
+          "label": "BODC",
+          "url": "https://www.bodc.ac.uk/"
+        }
+      ],
+      "description": "UK marine data center providing oceanographic holdings, a cruise inventory, and vocabulary services.",
+      "profile_status": "needed",
+      "status_note": "describe related services within the profile",
+      "profile_path": null
+    },
+    {
+      "id": "mgds",
+      "kind": "facility",
+      "name": "MGDS — Marine Geoscience Data System",
+      "links": [
+        {
+          "label": "MGDS",
+          "url": "https://www.marine-geo.org/"
+        },
+        {
+          "label": "scope and related systems",
+          "url": "https://www.marine-geo.org/about/overview.php"
+        }
+      ],
+      "description": "Marine geoscience data system with multiple research collections, including Antarctic and Southern Ocean data.",
+      "profile_status": "needed",
+      "status_note": "explain collection scope and relationships with R2R and USAP-DC",
+      "profile_path": null
+    },
+    {
+      "id": "jamstec",
+      "kind": "facility",
+      "name": "JAMSTEC — Japan Agency for Marine-Earth Science and Technology",
+      "links": [
+        {
+          "label": "Databases and data services",
+          "url": "https://www.jamstec.go.jp/e/database/"
+        }
+      ],
+      "description": "Provides marine observations, samples, imagery, and other research resources through multiple systems, including the DARWIN cruise data and sample system.",
+      "profile_status": "needed",
+      "status_note": "provisional facility-wide scope, with DARWIN as an initial focus",
+      "profile_path": null
+    },
+    {
+      "id": "jma-ocean-observations",
+      "kind": "facility",
+      "name": "JMA — Oceanographic and Marine Meteorological Observations",
+      "links": [
+        {
+          "label": "Ocean observations and data",
+          "url": "https://www.data.jma.go.jp/kaiyou/db/vessel_obs/data-report/html/index_e.html"
+        }
+      ],
+      "description": "Japan Meteorological Agency research-vessel and buoy observations in the western North Pacific and seas adjacent to Japan.",
+      "profile_status": "needed",
+      "status_note": "scope is the ocean observation data service",
+      "profile_path": null
+    },
+    {
+      "id": "pangaea",
+      "kind": "facility",
+      "name": "PANGAEA — Data Publisher for Earth & Environmental Science",
+      "links": [
+        {
+          "label": "PANGAEA",
+          "url": "https://www.pangaea.de/"
+        }
+      ],
+      "description": "Archives, publishes, and distributes georeferenced Earth and environmental research data, including marine data; hosted in Germany by AWI and MARUM.",
+      "profile_status": "needed",
+      "status_note": "",
+      "profile_path": null
+    },
+    {
+      "id": "ioos",
+      "kind": "facility",
+      "name": "U.S. IOOS — Integrated Ocean Observing System",
+      "links": [
+        {
+          "label": "IOOS",
+          "url": "https://ioos.noaa.gov/"
+        },
+        {
+          "label": "data access overview",
+          "url": "https://ioos.noaa.gov/data/access-ioos-data/"
+        }
+      ],
+      "description": "Distributed observing system whose data are provided through Data Assembly Centers, Regional Associations, and national access services.",
+      "profile_status": "scope-needed",
+      "status_note": "identify specific facilities and services to profile",
+      "profile_path": null
+    },
+    {
+      "id": "ioos-regional-associations",
+      "kind": "facility",
+      "name": "IOOS Regional Associations",
+      "links": [
+        {
+          "label": "Regional Associations",
+          "url": "https://ioos.noaa.gov/about/regional-associations/"
+        }
+      ],
+      "description": "Regional observing networks and their data facilities serving U.S. coastal waters and the Great Lakes.",
+      "profile_status": "needed",
+      "status_note": "individual associations to identify",
+      "profile_path": null
+    },
+    {
+      "id": "ooi",
+      "kind": "facility",
+      "name": "OOI — Ocean Observatories Initiative",
+      "links": [
+        {
+          "label": "OOI",
+          "url": "https://oceanobservatories.org/"
+        },
+        {
+          "label": "data access guide",
+          "url": "https://oceanobservatories.org/data-access/"
+        }
+      ],
+      "description": "Sustained ocean observations from instrumented arrays, including moorings, gliders, and cabled infrastructure; access options include Data Explorer, cruise data, and raw data.",
+      "profile_status": "needed",
+      "status_note": "",
+      "profile_path": null
+    },
+    {
+      "id": "argo",
+      "kind": "facility",
+      "name": "Argo data system — DACs and GDACs",
+      "links": [
+        {
+          "label": "Argo data system",
+          "url": "https://argo.ucsd.edu/organization/argo-data-system/"
+        },
+        {
+          "label": "GDAC access",
+          "url": "https://argo.ucsd.edu/data/data-from-gdacs/"
+        }
+      ],
+      "description": "Distributed system for processing, quality control, and dissemination of profiling-float data through Data Assembly Centers and Global Data Assembly Centers.",
+      "profile_status": "needed",
+      "status_note": "provisional system-wide scope, with center roles to explain in the profile",
+      "profile_path": null
+    },
+    {
+      "id": "us-argo-dac",
+      "kind": "facility",
+      "name": "U.S. Argo Data Assembly Center — NOAA AOML",
+      "links": [
+        {
+          "label": "AOML Argo",
+          "url": "https://www.aoml.noaa.gov/argo/"
+        }
+      ],
+      "description": "Processes, quality-controls, and distributes U.S. Argo float data into the international Argo data system.",
+      "profile_status": "needed",
+      "status_note": "",
+      "profile_path": null
+    },
+    {
+      "id": "oceansites",
+      "kind": "facility",
+      "name": "OceanSITES data system",
+      "links": [
+        {
+          "label": "OceanSITES GDAC at NDBC",
+          "url": "https://dods.ndbc.noaa.gov/oceansites/"
+        }
+      ],
+      "description": "Data from an international network of sustained open-ocean time-series stations, distributed through Global Data Assembly Centers.",
+      "profile_status": "needed",
+      "status_note": "provisional system-wide scope, with center roles to explain in the profile",
+      "profile_path": null
+    },
+    {
+      "id": "obis-global",
+      "kind": "discovery",
+      "name": "OBIS — Ocean Biodiversity Information System",
+      "links": [
+        {
+          "label": "OBIS",
+          "url": "https://obis.org/"
+        },
+        {
+          "label": "API",
+          "url": "https://api.obis.org/"
+        }
+      ],
+      "description": "Global marine biodiversity aggregation and discovery service providing access to observations from a network of nodes, including OBIS-USA.",
+      "profile_status": "needed",
+      "status_note": "distinguish the global service from individual nodes",
+      "profile_path": null
+    },
+    {
+      "id": "odis-catalogue",
+      "kind": "discovery",
+      "name": "ODIS Catalogue of Sources — IOC Ocean Data and Information System",
+      "links": [
+        {
+          "label": "Catalogue",
+          "url": "https://catalogue.odis.org/"
+        },
+        {
+          "label": "search",
+          "url": "https://catalogue.odis.org/search"
+        },
+        {
+          "label": "search and API help",
+          "url": "https://catalogue.odis.org/help"
+        }
+      ],
+      "description": "Ocean-specific directory of data systems, catalogs, products, and other information resources. Records describe source type, themes, geographic scope, and available machine interfaces; verify current capabilities with the source itself.",
+      "profile_status": "needed",
+      "status_note": "focus on resource-type filtering, interpreting records, and distinguishing the Catalogue from broader ODIS services",
+      "profile_path": null
+    },
+    {
+      "id": "re3data",
+      "kind": "discovery",
+      "name": "re3data — Registry of Research Data Repositories",
+      "links": [
+        {
+          "label": "re3data",
+          "url": "https://www.re3data.org/"
+        },
+        {
+          "label": "about and search features",
+          "url": "https://www.re3data.org/about"
+        },
+        {
+          "label": "official API",
+          "url": "https://www.re3data.org/api/doc/"
+        }
+      ],
+      "description": "Global registry for discovering data facilities across disciplines. Search and filter repository records, then verify relevant holdings and access methods with the facility itself. Provides structured metadata through an official API.",
+      "profile_status": "needed",
+      "status_note": "focus on narrowing searches and interpreting registry records",
+      "profile_path": null
+    },
+    {
+      "id": "noaa-onestop",
+      "kind": "discovery",
+      "name": "NOAA OneStop",
+      "links": [
+        {
+          "label": "OneStop",
+          "url": "https://data.noaa.gov/onestop/"
+        },
+        {
+          "label": "official overview",
+          "url": "https://www.ncei.noaa.gov/resources/metadata/usage"
+        }
+      ],
+      "description": "Searches NOAA's metadata catalog across disciplines and connects users to collections, granules, and their data access paths.",
+      "profile_status": "needed",
+      "status_note": "",
+      "profile_path": null
+    },
+    {
+      "id": "oae-data-commons",
+      "kind": "discovery",
+      "name": "OAE Data Commons — OAE Data Search",
+      "links": [
+        {
+          "label": "OAE Data Commons",
+          "url": "https://oaedata.org/"
+        },
+        {
+          "label": "official overview",
+          "url": "https://www.carbontosea.org/2026/10/06/oae-data-commons/"
+        },
+        {
+          "label": "OAE Data Protocol",
+          "url": "https://www.carbontosea.org/oae-data-protocol/1-0-0/"
+        }
+      ],
+      "description": "Registry of ocean alkalinity enhancement projects and datasets, with discovery and access-request workflows. The associated OAE Data Protocol describes data-management guidance rather than the registry itself.",
+      "profile_status": "needed",
+      "status_note": "",
+      "profile_path": null
+    },
+    {
+      "id": "hypoxia-watch",
+      "kind": "discovery",
+      "name": "NCEI Hypoxia Watch Map Viewer",
+      "links": [
+        {
+          "label": "Product page, map, and tutorial",
+          "url": "https://www.ncei.noaa.gov/products/gulf-america-hypoxia-watch"
+        }
+      ],
+      "description": "Map-based discovery and download of bottom dissolved oxygen observations and hypoxia products from NOAA's summer groundfish surveys. A collection-specific access tool, rather than a separate archive.",
+      "profile_status": "needed",
+      "status_note": "",
+      "profile_path": null
+    },
+    {
+      "id": "ioos-national-portal",
+      "kind": "discovery",
+      "name": "IOOS National Data Portal",
+      "links": [
+        {
+          "label": "Official access overview",
+          "url": "https://ioos.noaa.gov/data/access-ioos-data/"
+        }
+      ],
+      "description": "National discovery entry point for IOOS observations and products from distributed providers.",
+      "profile_status": "needed",
+      "status_note": "coordinate with IOOS facility scope",
+      "profile_path": null
+    }
+  ]
+}

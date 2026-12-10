@@ -1,0 +1,63 @@
+name: Catalog tables
+
+on:
+  push:
+    paths:
+      - data-facilities/catalog.json
+      - data-facilities/README.md
+      - data-facilities/*.md
+      - scripts/catalog.py
+      - tests/**
+      - .github/workflows/catalog.yml
+  pull_request:
+    paths:
+      - data-facilities/**
+      - scripts/catalog.py
+      - tests/**
+      - .github/workflows/catalog.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalog-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/catalog.py --check
+      - run: python3 -m unittest discover -s tests -v
+
+  update-tables:
+    if: github.event_name != 'pull_request' && !startsWith(github.ref_name, 'automation/')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/catalog.py
+      - name: Propose generated table update
+        uses: peter-evans/create-pull-request@v8
+        with:
+          add-paths: data-facilities/README.md
+          base: ${{ github.ref_name }}
+          branch: automation/catalog-tables-${{ github.ref_name }}
+          delete-branch: true
+          commit-message: Regenerate catalog README tables
+          title: Regenerate catalog README tables
+          body: |
+            Regenerates only the marked catalog tables from data-facilities/catalog.json.
+            Review and merge into this PR's base branch. This does not publish a website.

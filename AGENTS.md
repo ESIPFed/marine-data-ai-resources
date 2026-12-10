@@ -12,6 +12,7 @@ Before making substantial changes, read:
 
 1. [README.md](README.md) for project scope and principles.
 2. [data-facilities/README.md](data-facilities/README.md) for the facility catalog and status terms.
+   Use [data-facilities/catalog.json](data-facilities/catalog.json) for structured records and stable resource IDs.
 3. [templates/data-facility-profile-template.md](templates/data-facility-profile-template.md) when creating or revising a facility profile.
 4. [CONTRIBUTING.md](CONTRIBUTING.md) for contribution requirements.
 
@@ -37,7 +38,8 @@ When helping with a marine-data question:
 5. Clearly label unsupported, experimental, internal, unadvertised, deprecated, or uncertain information.
 6. Record the profile's preparer, review status, sources, and review date.
 7. Remove template comments, placeholders, and unused optional sections before proposing publication.
-8. Add or update the corresponding entry in `data-facilities/README.md`.
+8. Add or update the corresponding record in `data-facilities/catalog.json`. Set `profile_path` to the existing profile's repository-relative path and record its status accurately.
+9. Run `python3 scripts/catalog.py` and commit the JSON with the regenerated README. Edit only the JSON for catalog records; the marked README tables are generated. Text outside the marked sections remains editable.
 
 Do not invent facility scope, authority, identifiers, relationships, interfaces, or policies. A community-contributed profile may be useful without implying that the facility has reviewed or endorsed it.
 
