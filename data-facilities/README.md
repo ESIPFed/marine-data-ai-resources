@@ -8,7 +8,7 @@ Create new profiles from the [facility page template](../templates/data-facility
 
 The canonical list is [catalog.json](catalog.json). Edit its records, then run `python3 scripts/catalog.py` from the repository root to regenerate the two tables below. Commit the JSON and generated README together. Text outside the marked table sections remains editable by hand.
 
-A facility can have a catalog record before it has a profile. Use a stable `id` and set `profile_path` to `null` until a real profile exists. See [CONTRIBUTING.md](../CONTRIBUTING.md#editing-catalog-records) for fields, examples, and the automatic table-update pull request workflow.
+A facility can have a catalog record before it has a profile. Use a stable `id` and set `profile_path` to `null` until a real profile exists. See [CONTRIBUTING.md](../CONTRIBUTING.md#editing-catalog-records) for fields, examples, and the automatic table-update pull request workflow. The [website instructions](../site/README.md) explain the searchable view and local preview.
 
 ## Profile status
 

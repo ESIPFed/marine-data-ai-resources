@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Community guidance for discovering and using marine data facilities, catalogs, and services.">
+  <title>Marine Data AI Resources · ESIP</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="catalog.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalog">Skip to catalog</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="identity" href="./"><span class="mark" aria-hidden="true">≈</span><span>ESIP <span class="muted">/</span> Marine Data Cluster</span></a>
+      <nav aria-label="Project"><a href="https://github.com/ESIPFed/marine-data-ai-resources">GitHub project ↗</a></nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">A community catalog · Early development</p>
+      <h1 id="page-title">Marine data resources</h1>
+      <p class="lead">Explore data facilities and discovery resources, then follow guidance for finding, accessing, and interpreting their data.</p>
+      <p class="intro-note">For people and AI agents. Profiles are growing through community contributions; a listing does not imply participation, review, or endorsement.</p>
+      <div class="intro-links"><a href="catalog.json">Read the catalog JSON</a><a href="https://github.com/ESIPFed/marine-data-ai-resources/blob/main/CONTRIBUTING.md">Contribute a profile ↗</a></div>
+    </section>
+    <section id="catalog" class="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading"><h2 id="catalog-title">Resource catalog</h2><p id="summary">Loading catalog…</p></div>
+      <form id="filters" class="filters" role="search">
+        <div class="search-field"><label for="search">Search resources</label><input id="search" name="q" type="search" placeholder="Try CTD, biodiversity, cruise, or a facility name" autocomplete="off"></div>
+        <div><label for="kind">Resource type</label><select id="kind" name="kind"><option value="">All resource types</option value="facility">Data facilities</option><option value="discovery">Catalogs &amp; discovery</option></select></div>
+        <div><label for="status">Profile status</label><select id="status" name="status"><option value="">All profile statuses</option></select></div>
+      </form>
+      <div class="results-toolbar">
+        <p id="results-count" role="status" aria-live="polite">Loading resources…</p>
+        <div class="toolbar-actions"><button id="clear" class="quiet" type="button">Clear filters</button><div class="view-switch" role="group" aria-label="Catalog view"><button id="table-view" type="button" aria-pressed="true">Table</button><button id="card-view" type="button" aria-pressed="false">Cards</button></div></div>
+      </div>
+      <div id="error" class="message" role="alert" hidden></div>
+      <div id="empty" class="message" hidden><h3>No matching resources</h3><p>Try a broader term or clear the filters. This catalog is a working list, not a complete inventory of marine data resources.</p></div>
+      <div id="table-container" class="table-scroll" role="region" aria-label="Resource catalog table" tabindex="0" hidden>
+        <table><caption class="sr-only">Marine data resources, descriptions, official links, and profile progress</caption><thead><tr><th scope="col">Resource</th><th scope="col">Description</th><th scope="col">Official links</th><th scope="col">Profile status</th></tr></thead><tbody id="table-body"></tbody></table>
+      </div>
+      <div id="cards" class="cards" hidden></div>
+      <p class="status-explainer">Profile status describes our documentation progress, not data quality, service availability, or certification. Verify current capabilities with the official provider.</p>
+      <noscript><p class="message">Enable JavaScript to search and filter, or browse the <a href="https://github.com/ESIPFed/marine-data-ai-resources/blob/main/data-facilities/README.md">Markdown catalog</a> and <a href="catalog.json">JSON records</a>.</p></noscript>
+    </section>
+  </main>
+  <footer class="shell footer"><p>Maintained through the <a href="https://www.esipfed.org/collaboration-areas/marine-data/">ESIP Marine Data Cluster</a>.</p><p>Catalog interface inspired by the ESIP Disasters Cluster’s <a href="https://github.com/ESIPFed/disasters-trusted-data-now">Trusted Data Now</a> project.</p></footer>
+</body>
+</html>

@@ -86,6 +86,10 @@ For automatic PR creation, the repository must permit GitHub Actions to create p
 
 PRs created with GitHub's built-in token may not start other workflows automatically. If branch rules require a check on that PR, a maintainer may need to run the check manually on its branch or push a reviewed commit to it.
 
+## Searchable website
+
+The website uses the same JSON and links to the existing Markdown profiles. See [site/README.md](site/README.md) for preview, build, and publication instructions. A branch preview does not publish a production site.
+
 ## Review expectations
 
 Contributors and reviewers should check that:
